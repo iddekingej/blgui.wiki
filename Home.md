@@ -1,7 +1,7 @@
 # Downloads
 
-**Release 0.4.4**
+**Release 0.6**
 
-* [Source code](https://github.com/iddekingej/bdgui/archive/v0.4.4.tar.gz)
+* [Source code](http://elaya.org/ding/0.6/bdgui-0.6.tar.gz)
 
-* [RPM Opensuse X86-64 bit](http://elaya.org/ding/0.4.4/bdgui-0.4.4-1.x86_64.rpm)
+* [RPM Opensuse 42.1 X86-64 bit](http://elaya.org/ding/0.6/bdgui-0.6-1.opensuse421.x86_64.rpm)
