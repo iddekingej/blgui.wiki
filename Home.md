@@ -1,6 +1,6 @@
 # Downloads
 
-**Release 0.6**
+**Release 0.9**
 
 * [Source code](http://elaya.org/ding/0.6/bdgui-0.6.tar.gz)
 
